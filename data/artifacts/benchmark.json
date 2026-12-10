@@ -1,0 +1,126 @@
+{
+  "machine": "12 luồng, Ubuntu 24.04.4 LTS, .NET 10.0.15",
+  "repeats": 3,
+  "results": [
+    {
+      "algorithm": "kmeans",
+      "n": 1000,
+      "seconds": 0.0830486,
+      "minSeconds": 0.082166,
+      "maxSeconds": 0.0957441,
+      "fitMegabytes": 0.5635147094726562,
+      "peakMegabytes": 46.2109375,
+      "repeatable": true
+    },
+    {
+      "algorithm": "ward",
+      "n": 1000,
+      "seconds": 0.0604227,
+      "minSeconds": 0.0582947,
+      "maxSeconds": 0.0618779,
+      "fitMegabytes": 0.47719573974609375,
+      "peakMegabytes": 45.109375,
+      "repeatable": true
+    },
+    {
+      "algorithm": "gmm",
+      "n": 1000,
+      "seconds": 0.0762462,
+      "minSeconds": 0.0761816,
+      "maxSeconds": 0.080233,
+      "fitMegabytes": 0.89422607421875,
+      "peakMegabytes": 46.8671875,
+      "repeatable": true
+    },
+    {
+      "algorithm": "kmeans",
+      "n": 2000,
+      "seconds": 0.136731,
+      "minSeconds": 0.1347517,
+      "maxSeconds": 0.1385488,
+      "fitMegabytes": 0.92498779296875,
+      "peakMegabytes": 46.0390625,
+      "repeatable": true
+    },
+    {
+      "algorithm": "ward",
+      "n": 2000,
+      "seconds": 0.1503494,
+      "minSeconds": 0.1493348,
+      "maxSeconds": 0.2247882,
+      "fitMegabytes": 0.9429397583007812,
+      "peakMegabytes": 45.23046875,
+      "repeatable": true
+    },
+    {
+      "algorithm": "gmm",
+      "n": 2000,
+      "seconds": 0.1117889,
+      "minSeconds": 0.1115331,
+      "maxSeconds": 0.1120422,
+      "fitMegabytes": 1.2189178466796875,
+      "peakMegabytes": 46.59375,
+      "repeatable": true
+    },
+    {
+      "algorithm": "kmeans",
+      "n": 3000,
+      "seconds": 0.2430022,
+      "minSeconds": 0.2396833,
+      "maxSeconds": 0.243398,
+      "fitMegabytes": 1.350189208984375,
+      "peakMegabytes": 46.30859375,
+      "repeatable": true
+    },
+    {
+      "algorithm": "ward",
+      "n": 3000,
+      "seconds": 0.1838207,
+      "minSeconds": 0.1831605,
+      "maxSeconds": 0.1871958,
+      "fitMegabytes": 1.4102859497070312,
+      "peakMegabytes": 45.296875,
+      "repeatable": true
+    },
+    {
+      "algorithm": "gmm",
+      "n": 3000,
+      "seconds": 0.3107512,
+      "minSeconds": 0.3081788,
+      "maxSeconds": 0.3110431,
+      "fitMegabytes": 2.3102645874023438,
+      "peakMegabytes": 46.875,
+      "repeatable": true
+    },
+    {
+      "algorithm": "kmeans",
+      "n": 4261,
+      "seconds": 0.2554254,
+      "minSeconds": 0.2550099,
+      "maxSeconds": 0.2632657,
+      "fitMegabytes": 1.7518157958984375,
+      "peakMegabytes": 46.3515625,
+      "repeatable": true
+    },
+    {
+      "algorithm": "ward",
+      "n": 4261,
+      "seconds": 0.2505882,
+      "minSeconds": 0.2488454,
+      "maxSeconds": 0.2511104,
+      "fitMegabytes": 1.9991378784179688,
+      "peakMegabytes": 45.14453125,
+      "repeatable": true
+    },
+    {
+      "algorithm": "gmm",
+      "n": 4261,
+      "seconds": 0.4037337,
+      "minSeconds": 0.4032845,
+      "maxSeconds": 0.4146233,
+      "fitMegabytes": 2.7527923583984375,
+      "peakMegabytes": 47.0625,
+      "repeatable": true
+    }
+  ]
+}

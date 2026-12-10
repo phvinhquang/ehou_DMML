@@ -1,0 +1,165 @@
+Đọc 9840 dòng; trùng giữa hai trang 1; thiếu mã khách 1; mã không phải hàng 1; giá trị không hợp lệ 1
+Đọc 9840 dòng; trùng giữa hai trang 1; thiếu mã khách 1; mã không phải hàng 1; giá trị không hợp lệ 1
+Còn 9711 dòng bán, 125 dòng trả; 150 khách, 3364 hoá đơn, 2009-12-01 đến 2011-12-08
+Còn 9711 dòng bán, 125 dòng trả; 150 khách, 3364 hoá đơn, 2009-12-01 đến 2011-12-08
+Mốc fit 2011-03-10: 150 khách, mua lại 86.0 %
+Mốc validation 2011-06-10: 150 khách, mua lại 89.3 %
+Mốc test 2011-09-10: 150 khách, mua lại 78.7 %
+Mốc deploy 2011-12-10: 150 khách, mua lại 0.0 %
+Mốc fit 2011-03-10: 150 khách, mua lại 86.0 %
+Mốc validation 2011-06-10: 150 khách, mua lại 89.3 %
+Mốc test 2011-09-10: 150 khách, mua lại 78.7 %
+Mốc deploy 2011-12-10: 150 khách, mua lại 0.0 %
+  kmeans-rfm-logz-k3         sil 0.631  ổn định 1.000  nhóm nhỏ nhất 0.273  R² val 0.8054
+  kmeans-rfm-logz-k4         sil 0.637  ổn định 0.982  nhóm nhỏ nhất 0.140  R² val 0.8231
+  ward-rfm-logz-k3           sil 0.589  ổn định 0.871  nhóm nhỏ nhất 0.227  R² val 0.7658
+  kmeans-rfm-logz-k3         sil 0.631  ổn định 1.000  nhóm nhỏ nhất 0.273  R² val 0.8054
+  ward-rfm-logz-k4           sil 0.619  ổn định 0.790  nhóm nhỏ nhất 0.107  R² val 0.9017
+  kmeans-rfm-logz-k4         sil 0.637  ổn định 0.982  nhóm nhỏ nhất 0.140  R² val 0.8231
+  ward-rfm-logz-k3           sil 0.589  ổn định 0.871  nhóm nhỏ nhất 0.227  R² val 0.7658
+  gmm-rfm-logz-k3            sil 0.631  ổn định 0.938  nhóm nhỏ nhất 0.273  R² val 0.8177
+  ward-rfm-logz-k4           sil 0.619  ổn định 0.790  nhóm nhỏ nhất 0.107  R² val 0.9017
+  gmm-rfm-logz-k3            sil 0.631  ổn định 0.938  nhóm nhỏ nhất 0.273  R² val 0.8177
+  gmm-rfm-logz-k4            sil 0.624  ổn định 0.900  nhóm nhỏ nhất 0.100  R² val 0.9217
+  gmm-rfm-logz-k4            sil 0.624  ổn định 0.900  nhóm nhỏ nhất 0.100  R² val 0.9217
+  kmeans-rfm-rank-k3         sil 0.447  ổn định 0.951  nhóm nhỏ nhất 0.260  R² val 0.7113
+  kmeans-rfm-rank-k4         sil 0.420  ổn định 0.744  nhóm nhỏ nhất 0.120  R² val 0.7181
+  kmeans-rfm-rank-k3         sil 0.447  ổn định 0.951  nhóm nhỏ nhất 0.260  R² val 0.7113
+  ward-rfm-rank-k3           sil 0.413  ổn định 0.791  nhóm nhỏ nhất 0.273  R² val 0.7343
+  kmeans-rfm-rank-k4         sil 0.420  ổn định 0.744  nhóm nhỏ nhất 0.120  R² val 0.7181
+  ward-rfm-rank-k3           sil 0.413  ổn định 0.791  nhóm nhỏ nhất 0.273  R² val 0.7343
+  ward-rfm-rank-k4           sil 0.381  ổn định 0.656  nhóm nhỏ nhất 0.107  R² val 0.7310
+  ward-rfm-rank-k4           sil 0.381  ổn định 0.656  nhóm nhỏ nhất 0.107  R² val 0.7310
+  gmm-rfm-rank-k3            sil 0.173  ổn định 0.304  nhóm nhỏ nhất 0.087  R² val 0.1153
+  gmm-rfm-rank-k3            sil 0.173  ổn định 0.304  nhóm nhỏ nhất 0.087  R² val 0.1153
+  gmm-rfm-rank-k4            sil 0.283  ổn định 0.597  nhóm nhỏ nhất 0.087  R² val 0.6704
+  gmm-rfm-rank-k4            sil 0.283  ổn định 0.597  nhóm nhỏ nhất 0.087  R² val 0.6704
+  kmeans-hanhvi-logz-k3      sil 0.547  ổn định 0.980  nhóm nhỏ nhất 0.320  R² val 0.8893
+  kmeans-hanhvi-logz-k4      sil 0.578  ổn định 0.923  nhóm nhỏ nhất 0.013  R² val 0.8923  (loại)
+  ward-hanhvi-logz-k3        sil 0.546  ổn định 0.980  nhóm nhỏ nhất 0.333  R² val 0.8907
+  kmeans-hanhvi-logz-k3      sil 0.547  ổn định 0.980  nhóm nhỏ nhất 0.320  R² val 0.8893
+  ward-hanhvi-logz-k4        sil 0.579  ổn định 0.947  nhóm nhỏ nhất 0.013  R² val 0.8932  (loại)
+  kmeans-hanhvi-logz-k4      sil 0.578  ổn định 0.923  nhóm nhỏ nhất 0.013  R² val 0.8923  (loại)
+  ward-hanhvi-logz-k3        sil 0.546  ổn định 0.980  nhóm nhỏ nhất 0.333  R² val 0.8907
+  ward-hanhvi-logz-k4        sil 0.579  ổn định 0.947  nhóm nhỏ nhất 0.013  R² val 0.8932  (loại)
+  gmm-hanhvi-logz-k3         sil 0.546  ổn định 0.960  nhóm nhỏ nhất 0.333  R² val 0.8907
+  gmm-hanhvi-logz-k3         sil 0.546  ổn định 0.960  nhóm nhỏ nhất 0.333  R² val 0.8907
+  gmm-hanhvi-logz-k4         sil 0.579  ổn định 0.937  nhóm nhỏ nhất 0.013  R² val 0.8459  (loại)
+  gmm-hanhvi-logz-k4         sil 0.579  ổn định 0.937  nhóm nhỏ nhất 0.013  R² val 0.8459  (loại)
+  kmeans-hanhvi-rank-k3      sil 0.369  ổn định 0.946  nhóm nhỏ nhất 0.280  R² val 0.8332
+  kmeans-hanhvi-rank-k3      sil 0.369  ổn định 0.946  nhóm nhỏ nhất 0.280  R² val 0.8332
+  kmeans-hanhvi-rank-k4      sil 0.350  ổn định 0.797  nhóm nhỏ nhất 0.040  R² val 0.8631
+  kmeans-hanhvi-rank-k4      sil 0.350  ổn định 0.797  nhóm nhỏ nhất 0.040  R² val 0.8631
+  ward-hanhvi-rank-k3        sil 0.363  ổn định 0.881  nhóm nhỏ nhất 0.253  R² val 0.8081
+  ward-hanhvi-rank-k3        sil 0.363  ổn định 0.881  nhóm nhỏ nhất 0.253  R² val 0.8081
+  ward-hanhvi-rank-k4        sil 0.362  ổn định 0.868  nhóm nhỏ nhất 0.060  R² val 0.7737
+  ward-hanhvi-rank-k4        sil 0.362  ổn định 0.868  nhóm nhỏ nhất 0.060  R² val 0.7737
+  gmm-hanhvi-rank-k3         sil 0.369  ổn định 0.542  nhóm nhỏ nhất 0.293  R² val 0.8805
+  gmm-hanhvi-rank-k3         sil 0.369  ổn định 0.542  nhóm nhỏ nhất 0.293  R² val 0.8805
+  gmm-hanhvi-rank-k4         sil 0.350  ổn định 0.703  nhóm nhỏ nhất 0.040  R² val 0.8631
+  gmm-hanhvi-rank-k4         sil 0.350  ổn định 0.703  nhóm nhỏ nhất 0.040  R² val 0.8631
+  kmeans-pca-logz-k3         sil 0.618  ổn định 0.836  nhóm nhỏ nhất 0.320  R² val 0.8893
+  kmeans-pca-logz-k3         sil 0.618  ổn định 0.836  nhóm nhỏ nhất 0.320  R² val 0.8893
+  kmeans-pca-logz-k4         sil 0.653  ổn định 0.937  nhóm nhỏ nhất 0.013  R² val 0.8923  (loại)
+  kmeans-pca-logz-k4         sil 0.653  ổn định 0.937  nhóm nhỏ nhất 0.013  R² val 0.8923  (loại)
+  ward-pca-logz-k3           sil 0.616  ổn định 0.967  nhóm nhỏ nhất 0.333  R² val 0.8907
+  ward-pca-logz-k3           sil 0.616  ổn định 0.967  nhóm nhỏ nhất 0.333  R² val 0.8907
+  ward-pca-logz-k4           sil 0.651  ổn định 0.935  nhóm nhỏ nhất 0.013  R² val 0.8932  (loại)
+  ward-pca-logz-k4           sil 0.651  ổn định 0.935  nhóm nhỏ nhất 0.013  R² val 0.8932  (loại)
+  gmm-pca-logz-k3            sil 0.616  ổn định 0.793  nhóm nhỏ nhất 0.333  R² val 0.8907
+  gmm-pca-logz-k3            sil 0.616  ổn định 0.793  nhóm nhỏ nhất 0.333  R² val 0.8907
+  gmm-pca-logz-k4            sil 0.651  ổn định 0.927  nhóm nhỏ nhất 0.013  R² val 0.8459  (loại)
+  gmm-pca-logz-k4            sil 0.651  ổn định 0.927  nhóm nhỏ nhất 0.013  R² val 0.8459  (loại)
+  kmeans-pca-rank-k3         sil 0.433  ổn định 0.966  nhóm nhỏ nhất 0.287  R² val 0.8363
+  kmeans-pca-rank-k3         sil 0.433  ổn định 0.966  nhóm nhỏ nhất 0.287  R² val 0.8363
+  kmeans-pca-rank-k4         sil 0.399  ổn định 0.736  nhóm nhỏ nhất 0.073  R² val 0.8627
+  kmeans-pca-rank-k4         sil 0.399  ổn định 0.736  nhóm nhỏ nhất 0.073  R² val 0.8627
+  ward-pca-rank-k3           sil 0.431  ổn định 0.922  nhóm nhỏ nhất 0.273  R² val 0.8316
+  ward-pca-rank-k3           sil 0.431  ổn định 0.922  nhóm nhỏ nhất 0.273  R² val 0.8316
+  ward-pca-rank-k4           sil 0.417  ổn định 0.822  nhóm nhỏ nhất 0.040  R² val 0.8492
+  ward-pca-rank-k4           sil 0.417  ổn định 0.822  nhóm nhỏ nhất 0.040  R² val 0.8492
+  gmm-pca-rank-k3            sil 0.373  ổn định 0.429  nhóm nhỏ nhất 0.300  R² val 0.8228
+  gmm-pca-rank-k3            sil 0.373  ổn định 0.429  nhóm nhỏ nhất 0.300  R² val 0.8228
+  gmm-pca-rank-k4            sil 0.376  ổn định 0.442  nhóm nhỏ nhất 0.060  R² val 0.8088
+  gmm-pca-rank-k4            sil 0.376  ổn định 0.442  nhóm nhỏ nhất 0.060  R² val 0.8088
+Chọn: gmm-rfm-logz-k4
+Chọn: gmm-rfm-logz-k4
+Test Hỗn hợp Gauss                        R² 0.8595  AUC 0.9306  top10 0.274  top20 0.548
+Test K-means                              R² 0.8047  AUC 0.8612  top10 0.274  top20 0.548
+Test Ward                                 R² 0.7942  AUC 0.8456  top10 0.274  top20 0.548
+Test Hỗn hợp Gauss                        R² 0.8595  AUC 0.9306  top10 0.274  top20 0.548
+Test Luật RFM 6 nhóm                      R² 0.8509  AUC 0.9690  top10 0.265  top20 0.529
+Test K-means                              R² 0.8047  AUC 0.8612  top10 0.274  top20 0.548
+Test Ô RFM 27 nhóm                        R² 0.9177  AUC 0.9690  top10 0.296  top20 0.560
+Test Ward                                 R² 0.7942  AUC 0.8456  top10 0.274  top20 0.548
+Test Chỉ số hoá đơn, 5 mức                R² 0.8877  AUC 0.9665  top10 0.274  top20 0.548
+Test Luật RFM 6 nhóm                      R² 0.8509  AUC 0.9690  top10 0.265  top20 0.529
+Test Ngẫu nhiên 4 nhóm                    R² -0.0296  AUC 0.4885  top10 0.100  top20 0.199
+Test Ô RFM 27 nhóm                        R² 0.9177  AUC 0.9690  top10 0.296  top20 0.560
+Test Hồi quy trên 8 biến (có giám sát)    R² 0.8882  AUC 0.9833  top10 0.292  top20 0.562
+Test Chỉ số hoá đơn, 5 mức                R² 0.8877  AUC 0.9665  top10 0.274  top20 0.548
+Test Ngẫu nhiên 4 nhóm                    R² -0.0296  AUC 0.4885  top10 0.100  top20 0.199
+Test Hồi quy trên 8 biến (có giám sát)    R² 0.8882  AUC 0.9833  top10 0.292  top20 0.562
+Nhóm 1: Chi lớn, vừa mua – 50 khách, 91.6 % doanh thu, mua lại 100.0 %
+Nhóm 2: Chi vừa, vừa mua – 9 khách, 1.0 % doanh thu, mua lại 31.2 %
+Nhóm 3: Chi vừa, mua gần đây – 45 khách, 6.9 % doanh thu, mua lại 100.0 %
+Nhóm 4: Chi ít, thưa dần – 46 khách, 0.4 % doanh thu, mua lại 46.2 %
+Xong sau 1.1 s
+Nhóm 1: Chi lớn, vừa mua – 50 khách, 91.6 % doanh thu, mua lại 100.0 %
+Nhóm 2: Chi vừa, vừa mua – 9 khách, 1.0 % doanh thu, mua lại 31.2 %
+Nhóm 3: Chi vừa, mua gần đây – 45 khách, 6.9 % doanh thu, mua lại 100.0 %
+Nhóm 4: Chi ít, thưa dần – 46 khách, 0.4 % doanh thu, mua lại 46.2 %
+Xong sau 1.1 s
+Đọc 9840 dòng; trùng giữa hai trang 1; thiếu mã khách 1; mã không phải hàng 1; giá trị không hợp lệ 1
+Còn 9711 dòng bán, 125 dòng trả; 150 khách, 3364 hoá đơn, 2009-12-01 đến 2011-12-08
+Mốc fit 2011-03-10: 150 khách, mua lại 86.0 %
+Mốc validation 2011-06-10: 150 khách, mua lại 89.3 %
+Mốc test 2011-09-10: 150 khách, mua lại 78.7 %
+Mốc deploy 2011-12-10: 150 khách, mua lại 0.0 %
+Chọn: gmm-rfm-logz-k4
+Test Hỗn hợp Gauss                        R² 0.8595  AUC 0.9306  top10 0.274  top20 0.548
+Test K-means                              R² 0.8047  AUC 0.8612  top10 0.274  top20 0.548
+Test Ward                                 R² 0.7942  AUC 0.8456  top10 0.274  top20 0.548
+Test Luật RFM 6 nhóm                      R² 0.8509  AUC 0.9690  top10 0.265  top20 0.529
+Test Ô RFM 27 nhóm                        R² 0.9177  AUC 0.9690  top10 0.296  top20 0.560
+Test Chỉ số hoá đơn, 5 mức                R² 0.8877  AUC 0.9665  top10 0.274  top20 0.548
+Test Ngẫu nhiên 4 nhóm                    R² -0.0296  AUC 0.4885  top10 0.100  top20 0.199
+Test Hồi quy trên 8 biến (có giám sát)    R² 0.8882  AUC 0.9833  top10 0.292  top20 0.562
+Nhóm 1: Chi lớn, vừa mua – 50 khách, 91.6 % doanh thu, mua lại 100.0 %
+Nhóm 2: Chi vừa, vừa mua – 9 khách, 1.0 % doanh thu, mua lại 31.2 %
+Nhóm 3: Chi vừa, mua gần đây – 45 khách, 6.9 % doanh thu, mua lại 100.0 %
+Nhóm 4: Chi ít, thưa dần – 46 khách, 0.4 % doanh thu, mua lại 46.2 %
+Xong sau 0.1 s
+Quét số nhóm
+Độ nhạy theo seed
+Độ dài cửa sổ quan sát
+Bỏ từng đặc trưng
+Phép biến đổi
+Trượt mốc theo tháng
+Chiến dịch theo ngân sách
+Chuyển nhóm giữa hai kỳ
+Nhóm con
+Lệch mức giữa hai kỳ
+Chất lượng mô hình triển khai
+Giữ hay bỏ dòng trùng
+Kiểm tra nhất quán
+Hội tụ, thời gian gán, tập trung doanh thu
+Đã ghi analysis.json
+Đọc 9840 dòng; trùng giữa hai trang 1; thiếu mã khách 1; mã không phải hàng 1; giá trị không hợp lệ 1
+Còn 9711 dòng bán, 125 dòng trả; 150 khách, 3364 hoá đơn, 2009-12-01 đến 2011-12-08
+
+  In process file artifacts produced:
+    - tests/PhanKhuc.Tests/bin/Release/net10.0/TestResults/coverage.xml
+
+Test run summary: Passed! - tests/PhanKhuc.Tests/bin/Release/net10.0/PhanKhuc.Tests.dll (net10.0|x64)
+  total: 71
+  failed: 0
+  succeeded: 71
+  skipped: 0
+  duration: 3s 852ms
+
+  Code Coverage Summary:
+    Total - Line: 98.1%
+    Total - Block: N/A
+    PhanKhuc - Line: 98.1%
+    PhanKhuc - Block: N/A

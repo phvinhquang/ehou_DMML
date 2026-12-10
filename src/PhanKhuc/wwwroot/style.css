@@ -1,0 +1,289 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    15px/1.5 "Segoe UI",
+    system-ui,
+    sans-serif;
+  background: #f4f2ee;
+  color: #23272b;
+}
+header {
+  background: #22282e;
+  color: #f6efe3;
+  padding: 14px 28px;
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 4px solid #e49b2d;
+}
+.brand {
+  font-size: 21px;
+  font-weight: 700;
+}
+.brand small {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: #c9c1b2;
+}
+nav {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+nav a {
+  color: #e9e2d5;
+  text-decoration: none;
+  padding: 7px 12px;
+  border-radius: 4px;
+}
+nav a:hover {
+  background: #343c45;
+}
+nav a.on {
+  background: #e49b2d;
+  color: #1c1f23;
+  font-weight: 600;
+}
+main {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 22px 24px 60px;
+}
+h1 {
+  font-size: 25px;
+  margin: 0 0 12px;
+}
+h2 {
+  font-size: 18px;
+  margin: 24px 0 8px;
+}
+a {
+  color: #0b5f7d;
+}
+.lead {
+  font-size: 16px;
+}
+.note {
+  color: #6b665d;
+  font-size: 13px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 14px;
+}
+.card {
+  background: #fff;
+  border: 1px solid #ded8cc;
+  border-top: 6px solid;
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+.card h2 {
+  margin: 0;
+}
+.card .name {
+  margin: 2px 0 8px;
+  font-weight: 600;
+}
+dl {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 8px;
+  margin: 0;
+  font-size: 14px;
+}
+dt {
+  color: #6b665d;
+}
+dd {
+  margin: 0;
+  text-align: right;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid #ded8cc;
+  font-size: 14px;
+}
+th,
+td {
+  padding: 6px 10px;
+  border-bottom: 1px solid #eee9df;
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  background: #ece7dc;
+}
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 800px) {
+  .two {
+    grid-template-columns: 1fr;
+  }
+}
+.chip {
+  display: inline-block;
+  padding: 1px 9px;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 13px;
+  text-decoration: none;
+}
+input {
+  padding: 6px 8px;
+  border: 1px solid #bdb5a6;
+  border-radius: 4px;
+  font: inherit;
+}
+button,
+.button {
+  background: #22282e;
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+button.danger {
+  background: #9d2f3b;
+  margin-top: 16px;
+}
+.stack label {
+  display: block;
+  margin: 0 0 8px;
+}
+.stack input[type="number"] {
+  width: 160px;
+  margin-left: 8px;
+}
+select {
+  padding: 6px 8px;
+  border: 1px solid #bdb5a6;
+  border-radius: 4px;
+  font: inherit;
+}
+.check {
+  background: #fff;
+  border: 1px solid #ded8cc;
+  border-left: 6px solid;
+  border-radius: 4px;
+  padding: 6px 10px;
+}
+.check small {
+  color: #6b665d;
+  margin-left: 8px;
+}
+.grid4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 10px;
+  align-items: end;
+}
+.grid4 input {
+  width: 100%;
+}
+.flash {
+  background: #fdf0d5;
+  border: 1px solid #e49b2d;
+  padding: 9px 14px;
+  border-radius: 4px;
+}
+.flash.bad {
+  background: #f8dcdf;
+  border-color: #9d2f3b;
+}
+.keep {
+  color: #216a3b;
+}
+.pull {
+  color: #9d2f3b;
+}
+.pager a {
+  margin: 0 8px;
+}
+.scatter {
+  width: 100%;
+  background: #fff;
+  border: 1px solid #ded8cc;
+  border-radius: 6px;
+}
+.scatter text {
+  font-size: 11px;
+  fill: #6b665d;
+}
+.scatter .grid {
+  stroke: #eee9df;
+}
+.scatter circle {
+  opacity: 0.6;
+}
+.card.c0,
+.check.c0 {
+  border-color: #0b6e8f;
+}
+.chip.c0 {
+  background: #0b6e8f;
+}
+.card.c1,
+.check.c1 {
+  border-color: #d1731a;
+}
+.chip.c1 {
+  background: #d1731a;
+}
+.card.c2,
+.check.c2 {
+  border-color: #6a4c93;
+}
+.chip.c2 {
+  background: #6a4c93;
+}
+.card.c3,
+.check.c3 {
+  border-color: #2f7d4a;
+}
+.chip.c3 {
+  background: #2f7d4a;
+}
+.card.c4,
+.check.c4 {
+  border-color: #b23a48;
+}
+.chip.c4 {
+  background: #b23a48;
+}
+.card.c5,
+.check.c5 {
+  border-color: #8a6d1d;
+}
+.chip.c5 {
+  background: #8a6d1d;
+}
+.card.c6,
+.check.c6 {
+  border-color: #4a5d8f;
+}
+.chip.c6 {
+  background: #4a5d8f;
+}
+.card.c7,
+.check.c7 {
+  border-color: #7a7a72;
+}
+.chip.c7 {
+  background: #7a7a72;
+}

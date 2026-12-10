@@ -1,0 +1,128 @@
+Mốc fit 2011-03-10: 4273 khách, mua lại 37.4 %
+Mốc validation 2011-06-10: 4323 khách, mua lại 36.3 %
+Mốc test 2011-09-10: 4306 khách, mua lại 50.8 %
+Mốc deploy 2011-12-10: 4261 khách, mua lại 0.0 %
+  kmeans-rfm-logz-k3         sil 0.347  ổn định 0.941  nhóm nhỏ nhất 0.183  R² val 0.2606
+  kmeans-rfm-logz-k4         sil 0.380  ổn định 0.943  nhóm nhỏ nhất 0.099  R² val 0.2861
+  kmeans-rfm-logz-k5         sil 0.336  ổn định 0.940  nhóm nhỏ nhất 0.092  R² val 0.3048
+  kmeans-rfm-logz-k6         sil 0.338  ổn định 0.848  nhóm nhỏ nhất 0.062  R² val 0.3111
+  kmeans-rfm-logz-k7         sil 0.290  ổn định 0.925  nhóm nhỏ nhất 0.058  R² val 0.3175
+  kmeans-rfm-logz-k8         sil 0.267  ổn định 0.717  nhóm nhỏ nhất 0.051  R² val 0.3197  (loại)
+  ward-rfm-logz-k3           sil 0.335  ổn định 0.475  nhóm nhỏ nhất 0.094  R² val 0.2488  (loại)
+  ward-rfm-logz-k4           sil 0.357  ổn định 0.528  nhóm nhỏ nhất 0.094  R² val 0.2865  (loại)
+  ward-rfm-logz-k5           sil 0.273  ổn định 0.448  nhóm nhỏ nhất 0.094  R² val 0.2974  (loại)
+  ward-rfm-logz-k6           sil 0.249  ổn định 0.464  nhóm nhỏ nhất 0.094  R² val 0.3060  (loại)
+  ward-rfm-logz-k7           sil 0.233  ổn định 0.479  nhóm nhỏ nhất 0.094  R² val 0.3108  (loại)
+  ward-rfm-logz-k8           sil 0.230  ổn định 0.491  nhóm nhỏ nhất 0.023  R² val 0.3069  (loại)
+  gmm-rfm-logz-k3            sil 0.270  ổn định 0.954  nhóm nhỏ nhất 0.311  R² val 0.2016
+  gmm-rfm-logz-k4            sil 0.274  ổn định 0.900  nhóm nhỏ nhất 0.120  R² val 0.2452
+  gmm-rfm-logz-k5            sil 0.183  ổn định 0.925  nhóm nhỏ nhất 0.118  R² val 0.2569
+  gmm-rfm-logz-k6            sil 0.202  ổn định 0.824  nhóm nhỏ nhất 0.053  R² val 0.2692
+  gmm-rfm-logz-k7            sil 0.171  ổn định 0.846  nhóm nhỏ nhất 0.053  R² val 0.2718
+  gmm-rfm-logz-k8            sil 0.167  ổn định 0.869  nhóm nhỏ nhất 0.053  R² val 0.2831
+  kmeans-rfm-rank-k3         sil 0.322  ổn định 0.941  nhóm nhỏ nhất 0.247  R² val 0.2741
+  kmeans-rfm-rank-k4         sil 0.330  ổn định 0.927  nhóm nhỏ nhất 0.174  R² val 0.2649
+  kmeans-rfm-rank-k5         sil 0.295  ổn định 0.917  nhóm nhỏ nhất 0.160  R² val 0.3024
+  kmeans-rfm-rank-k6         sil 0.285  ổn định 0.704  nhóm nhỏ nhất 0.102  R² val 0.3090  (loại)
+  kmeans-rfm-rank-k7         sil 0.283  ổn định 0.596  nhóm nhỏ nhất 0.061  R² val 0.3108  (loại)
+  kmeans-rfm-rank-k8         sil 0.279  ổn định 0.677  nhóm nhỏ nhất 0.067  R² val 0.3118  (loại)
+  ward-rfm-rank-k3           sil 0.250  ổn định 0.586  nhóm nhỏ nhất 0.256  R² val 0.2584  (loại)
+  ward-rfm-rank-k4           sil 0.239  ổn định 0.492  nhóm nhỏ nhất 0.153  R² val 0.2592  (loại)
+  ward-rfm-rank-k5           sil 0.214  ổn định 0.404  nhóm nhỏ nhất 0.076  R² val 0.3044  (loại)
+  ward-rfm-rank-k6           sil 0.210  ổn định 0.401  nhóm nhỏ nhất 0.074  R² val 0.3080  (loại)
+  ward-rfm-rank-k7           sil 0.208  ổn định 0.386  nhóm nhỏ nhất 0.074  R² val 0.3087  (loại)
+  ward-rfm-rank-k8           sil 0.213  ổn định 0.391  nhóm nhỏ nhất 0.074  R² val 0.3160  (loại)
+  gmm-rfm-rank-k3            sil 0.191  ổn định 0.962  nhóm nhỏ nhất 0.186  R² val 0.1721
+  gmm-rfm-rank-k4            sil 0.148  ổn định 0.921  nhóm nhỏ nhất 0.172  R² val 0.2406
+  gmm-rfm-rank-k5            sil 0.113  ổn định 0.900  nhóm nhỏ nhất 0.120  R² val 0.2615
+  gmm-rfm-rank-k6            sil 0.155  ổn định 0.844  nhóm nhỏ nhất 0.120  R² val 0.2660
+  gmm-rfm-rank-k7            sil 0.137  ổn định 0.800  nhóm nhỏ nhất 0.077  R² val 0.2875
+  gmm-rfm-rank-k8            sil 0.117  ổn định 0.768  nhóm nhỏ nhất 0.003  R² val 0.2876  (loại)
+  kmeans-hanhvi-logz-k3      sil 0.206  ổn định 0.911  nhóm nhỏ nhất 0.287  R² val 0.2368
+  kmeans-hanhvi-logz-k4      sil 0.226  ổn định 0.811  nhóm nhỏ nhất 0.057  R² val 0.2468
+  kmeans-hanhvi-logz-k5      sil 0.241  ổn định 0.799  nhóm nhỏ nhất 0.028  R² val 0.2444  (loại)
+  kmeans-hanhvi-logz-k6      sil 0.224  ổn định 0.787  nhóm nhỏ nhất 0.027  R² val 0.2725  (loại)
+  kmeans-hanhvi-logz-k7      sil 0.209  ổn định 0.799  nhóm nhỏ nhất 0.027  R² val 0.2809  (loại)
+  kmeans-hanhvi-logz-k8      sil 0.192  ổn định 0.571  nhóm nhỏ nhất 0.027  R² val 0.2786  (loại)
+  ward-hanhvi-logz-k3        sil 0.236  ổn định 0.467  nhóm nhỏ nhất 0.060  R² val 0.1738  (loại)
+  ward-hanhvi-logz-k4        sil 0.246  ổn định 0.453  nhóm nhỏ nhất 0.018  R² val 0.1806  (loại)
+  ward-hanhvi-logz-k5        sil 0.190  ổn định 0.377  nhóm nhỏ nhất 0.018  R² val 0.2532  (loại)
+  ward-hanhvi-logz-k6        sil 0.135  ổn định 0.332  nhóm nhỏ nhất 0.018  R² val 0.2720  (loại)
+  ward-hanhvi-logz-k7        sil 0.135  ổn định 0.317  nhóm nhỏ nhất 0.018  R² val 0.2595  (loại)
+  ward-hanhvi-logz-k8        sil 0.146  ổn định 0.353  nhóm nhỏ nhất 0.018  R² val 0.2660  (loại)
+  gmm-hanhvi-logz-k3         sil 0.171  ổn định 0.843  nhóm nhỏ nhất 0.152  R² val 0.0928
+  gmm-hanhvi-logz-k4         sil 0.057  ổn định 0.736  nhóm nhỏ nhất 0.126  R² val 0.1452  (loại)
+  gmm-hanhvi-logz-k5         sil 0.072  ổn định 0.881  nhóm nhỏ nhất 0.045  R² val 0.1576
+  gmm-hanhvi-logz-k6         sil 0.074  ổn định 0.795  nhóm nhỏ nhất 0.042  R² val 0.1718  (loại)
+  gmm-hanhvi-logz-k7         sil 0.054  ổn định 0.841  nhóm nhỏ nhất 0.040  R² val 0.1953
+  gmm-hanhvi-logz-k8         sil 0.040  ổn định 0.818  nhóm nhỏ nhất 0.018  R² val 0.2021  (loại)
+  kmeans-hanhvi-rank-k3      sil 0.217  ổn định 0.955  nhóm nhỏ nhất 0.328  R² val 0.2170
+  kmeans-hanhvi-rank-k4      sil 0.199  ổn định 0.821  nhóm nhỏ nhất 0.225  R² val 0.2534
+  kmeans-hanhvi-rank-k5      sil 0.190  ổn định 0.898  nhóm nhỏ nhất 0.169  R² val 0.2546
+  kmeans-hanhvi-rank-k6      sil 0.179  ổn định 0.823  nhóm nhỏ nhất 0.134  R² val 0.2643
+  kmeans-hanhvi-rank-k7      sil 0.181  ổn định 0.658  nhóm nhỏ nhất 0.067  R² val 0.2625  (loại)
+  kmeans-hanhvi-rank-k8      sil 0.170  ổn định 0.710  nhóm nhỏ nhất 0.072  R² val 0.2528  (loại)
+  ward-hanhvi-rank-k3        sil 0.163  ổn định 0.360  nhóm nhỏ nhất 0.164  R² val 0.2242  (loại)
+  ward-hanhvi-rank-k4        sil 0.125  ổn định 0.309  nhóm nhỏ nhất 0.135  R² val 0.2419  (loại)
+  ward-hanhvi-rank-k5        sil 0.131  ổn định 0.324  nhóm nhỏ nhất 0.121  R² val 0.2546  (loại)
+  ward-hanhvi-rank-k6        sil 0.126  ổn định 0.343  nhóm nhỏ nhất 0.101  R² val 0.2576  (loại)
+  ward-hanhvi-rank-k7        sil 0.120  ổn định 0.368  nhóm nhỏ nhất 0.101  R² val 0.2560  (loại)
+  ward-hanhvi-rank-k8        sil 0.116  ổn định 0.372  nhóm nhỏ nhất 0.044  R² val 0.2581  (loại)
+  gmm-hanhvi-rank-k3         sil 0.156  ổn định 0.652  nhóm nhỏ nhất 0.048  R² val 0.0755  (loại)
+  gmm-hanhvi-rank-k4         sil 0.143  ổn định 0.863  nhóm nhỏ nhất 0.033  R² val 0.1427
+  gmm-hanhvi-rank-k5         sil 0.109  ổn định 0.718  nhóm nhỏ nhất 0.034  R² val 0.1575  (loại)
+  gmm-hanhvi-rank-k6         sil 0.104  ổn định 0.708  nhóm nhỏ nhất 0.020  R² val 0.1369  (loại)
+  gmm-hanhvi-rank-k7         sil 0.066  ổn định 0.916  nhóm nhỏ nhất 0.015  R² val 0.1826  (loại)
+  gmm-hanhvi-rank-k8         sil 0.053  ổn định 0.798  nhóm nhỏ nhất 0.016  R² val 0.1996  (loại)
+  kmeans-pca-logz-k3         sil 0.243  ổn định 0.859  nhóm nhỏ nhất 0.290  R² val 0.2328
+  kmeans-pca-logz-k4         sil 0.260  ổn định 0.838  nhóm nhỏ nhất 0.028  R² val 0.2363  (loại)
+  kmeans-pca-logz-k5         sil 0.286  ổn định 0.859  nhóm nhỏ nhất 0.028  R² val 0.2438  (loại)
+  kmeans-pca-logz-k6         sil 0.269  ổn định 0.748  nhóm nhỏ nhất 0.027  R² val 0.2764  (loại)
+  kmeans-pca-logz-k7         sil 0.258  ổn định 0.767  nhóm nhỏ nhất 0.027  R² val 0.2843  (loại)
+  kmeans-pca-logz-k8         sil 0.241  ổn định 0.614  nhóm nhỏ nhất 0.027  R² val 0.2779  (loại)
+  ward-pca-logz-k3           sil 0.167  ổn định 0.296  nhóm nhỏ nhất 0.224  R² val 0.2290  (loại)
+  ward-pca-logz-k4           sil 0.177  ổn định 0.295  nhóm nhỏ nhất 0.055  R² val 0.2378  (loại)
+  ward-pca-logz-k5           sil 0.199  ổn định 0.370  nhóm nhỏ nhất 0.022  R² val 0.2359  (loại)
+  ward-pca-logz-k6           sil 0.212  ổn định 0.349  nhóm nhỏ nhất 0.022  R² val 0.2217  (loại)
+  ward-pca-logz-k7           sil 0.206  ổn định 0.347  nhóm nhỏ nhất 0.022  R² val 0.2289  (loại)
+  ward-pca-logz-k8           sil 0.182  ổn định 0.377  nhóm nhỏ nhất 0.022  R² val 0.2325  (loại)
+  gmm-pca-logz-k3            sil 0.165  ổn định 0.865  nhóm nhỏ nhất 0.117  R² val 0.1400
+  gmm-pca-logz-k4            sil 0.076  ổn định 0.918  nhóm nhỏ nhất 0.081  R² val 0.1149
+  gmm-pca-logz-k5            sil 0.057  ổn định 0.832  nhóm nhỏ nhất 0.052  R² val 0.1292
+  gmm-pca-logz-k6            sil 0.048  ổn định 0.656  nhóm nhỏ nhất 0.046  R² val 0.1422  (loại)
+  gmm-pca-logz-k7            sil 0.074  ổn định 0.679  nhóm nhỏ nhất 0.047  R² val 0.1538  (loại)
+  gmm-pca-logz-k8            sil 0.066  ổn định 0.753  nhóm nhỏ nhất 0.036  R² val 0.1775  (loại)
+  kmeans-pca-rank-k3         sil 0.251  ổn định 0.956  nhóm nhỏ nhất 0.326  R² val 0.2149
+  kmeans-pca-rank-k4         sil 0.233  ổn định 0.795  nhóm nhỏ nhất 0.217  R² val 0.2512  (loại)
+  kmeans-pca-rank-k5         sil 0.227  ổn định 0.885  nhóm nhỏ nhất 0.168  R² val 0.2529
+  kmeans-pca-rank-k6         sil 0.217  ổn định 0.844  nhóm nhỏ nhất 0.134  R² val 0.2645
+  kmeans-pca-rank-k7         sil 0.208  ổn định 0.575  nhóm nhỏ nhất 0.108  R² val 0.2747  (loại)
+  kmeans-pca-rank-k8         sil 0.211  ổn định 0.606  nhóm nhỏ nhất 0.078  R² val 0.2506  (loại)
+  ward-pca-rank-k3           sil 0.152  ổn định 0.293  nhóm nhỏ nhất 0.140  R² val 0.2096  (loại)
+  ward-pca-rank-k4           sil 0.134  ổn định 0.229  nhóm nhỏ nhất 0.140  R² val 0.2046  (loại)
+  ward-pca-rank-k5           sil 0.148  ổn định 0.257  nhóm nhỏ nhất 0.140  R² val 0.2111  (loại)
+  ward-pca-rank-k6           sil 0.165  ổn định 0.285  nhóm nhỏ nhất 0.103  R² val 0.2231  (loại)
+  ward-pca-rank-k7           sil 0.150  ổn định 0.305  nhóm nhỏ nhất 0.049  R² val 0.2156  (loại)
+  ward-pca-rank-k8           sil 0.141  ổn định 0.327  nhóm nhỏ nhất 0.049  R² val 0.2157  (loại)
+  gmm-pca-rank-k3            sil 0.166  ổn định 0.941  nhóm nhỏ nhất 0.094  R² val 0.1392
+  gmm-pca-rank-k4            sil 0.103  ổn định 0.768  nhóm nhỏ nhất 0.051  R² val 0.1396  (loại)
+  gmm-pca-rank-k5            sil 0.058  ổn định 0.756  nhóm nhỏ nhất 0.051  R² val 0.1399  (loại)
+  gmm-pca-rank-k6            sil 0.038  ổn định 0.697  nhóm nhỏ nhất 0.038  R² val 0.1388  (loại)
+  gmm-pca-rank-k7            sil 0.086  ổn định 0.837  nhóm nhỏ nhất 0.038  R² val 0.1633
+  gmm-pca-rank-k8            sil 0.054  ổn định 0.688  nhóm nhỏ nhất 0.015  R² val 0.1707  (loại)
+Chọn: kmeans-rfm-logz-k7
+Test K-means                              R² 0.1810  AUC 0.7511  top10 0.540  top20 0.658
+Test Hỗn hợp Gauss                        R² 0.1597  AUC 0.7454  top10 0.448  top20 0.652
+Test Luật RFM 6 nhóm                      R² 0.1550  AUC 0.7374  top10 0.356  top20 0.639
+Test Ô RFM 27 nhóm                        R² 0.1774  AUC 0.7567  top10 0.356  top20 0.655
+Test Chỉ số hoá đơn, 5 mức                R² 0.1591  AUC 0.7418  top10 0.531  top20 0.642
+Test Ngẫu nhiên 7 nhóm                    R² -0.0897  AUC 0.5001  top10 0.095  top20 0.194
+Test Hồi quy trên 8 biến (có giám sát)    R² 0.1989  AUC 0.7653  top10 0.537  top20 0.663
+Nhóm 1: Chi rất lớn, vừa mua – 289 khách, 49.1 % doanh thu, mua lại 96.7 %
+Nhóm 2: Chi lớn, mua gần đây – 617 khách, 21.0 % doanh thu, mua lại 79.5 %
+Nhóm 3: Chi lớn, vừa mua – 377 khách, 10.0 % doanh thu, mua lại 75.4 %
+Nhóm 4: Chi vừa, thưa dần – 836 khách, 9.9 % doanh thu, mua lại 48.3 %
+Nhóm 5: Chi vừa, mua gần đây – 583 khách, 5.3 % doanh thu, mua lại 57.4 %
+Nhóm 6: Chi ít, mới mua một lần – 689 khách, 2.2 % doanh thu, mua lại 43.0 %
+Nhóm 7: Chi ít, một lần rồi thôi – 870 khách, 2.6 % doanh thu, mua lại 25.4 %
+Xong sau 80.6 s

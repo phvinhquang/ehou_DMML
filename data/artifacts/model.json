@@ -1,0 +1,354 @@
+{
+  "spec": {
+    "featureSet": "rfm",
+    "transform": "logz",
+    "algorithm": "kmeans",
+    "k": 7,
+    "id": "kmeans-rfm-logz-k7"
+  },
+  "preprocess": {
+    "featureSet": "rfm",
+    "transform": "logz",
+    "columns": [
+      0,
+      1,
+      2
+    ],
+    "low": [
+      0.8054206759888088,
+      0.6931471805599453,
+      3.713360666658585
+    ],
+    "high": [
+      5.868783252956653,
+      3.367295829986474,
+      9.722707778563905
+    ],
+    "mean": [
+      3.796880830676385,
+      1.323787410655614,
+      6.533656822179163
+    ],
+    "deviation": [
+      1.3204027022916869,
+      0.65404346236419,
+      1.2122427570076169
+    ],
+    "grid": [],
+    "components": []
+  },
+  "model": {
+    "algorithm": "kmeans",
+    "centers": [
+      [
+        -1.3859573259448126,
+        2.355849203467369,
+        1.866933732657362
+      ],
+      [
+        -0.0772934971292141,
+        0.8864952161855779,
+        0.9700360912399575
+      ],
+      [
+        -1.490603439674135,
+        0.9175009112692835,
+        0.8161735435979552
+      ],
+      [
+        0.6489842690416215,
+        -0.23091552813595748,
+        0.13991025460743545
+      ],
+      [
+        -0.8381551681289813,
+        -0.07441232963671143,
+        -0.05482006030022889
+      ],
+      [
+        -0.12514480541646794,
+        -0.844202320952948,
+        -0.9365230840520853
+      ],
+      [
+        1.1982846399037557,
+        -0.8685317734492826,
+        -1.0178092135108114
+      ]
+    ],
+    "weights": [],
+    "covariances": [],
+    "k": 7
+  },
+  "cutoff": "2011-12-10T00:00:00",
+  "profileCutoff": "2011-09-10T00:00:00",
+  "overallMedian": [
+    50.28263888888889,
+    2,
+    647.4,
+    292.46999999999997,
+    35,
+    239.2486111111111,
+    0,
+    163.33333333333334
+  ],
+  "segments": [
+    {
+      "segment": 0,
+      "name": "Chi rất lớn, vừa mua",
+      "size": 289,
+      "share": 0.06782445435343816,
+      "revenueShare": 0.49128812196116145,
+      "median": [
+        5.5625,
+        16,
+        6147.400000000001,
+        399.79799999999994,
+        152,
+        354.28819444444446,
+        0.010157072910999732,
+        230.25
+      ],
+      "mean": [
+        8.962211649365637,
+        21.3840830449827,
+        13579.441107266433,
+        592.429826281362,
+        199.08304498269896,
+        330.51522971933844,
+        0.023849656560882653,
+        336.8458205366198
+      ],
+      "repurchase": 0.966789667896679,
+      "spend": 4854.034612546121,
+      "logSpend": 7.403967980285171,
+      "topProducts": [
+        "I LOVE LONDON BEAKER (8% khách nhóm, gấp 6,9 lần)",
+        "WOODEN ADVENT CALENDAR RED (13% khách nhóm, gấp 6,9 lần)",
+        "LUNCH BAG RED VINTAGE DOILY (15% khách nhóm, gấp 6,2 lần)",
+        "CLASSIC BICYCLE CLIPS (11% khách nhóm, gấp 6,1 lần)",
+        "DAIRY MAID STRIPE MUG (9% khách nhóm, gấp 6,0 lần)"
+      ]
+    },
+    {
+      "segment": 1,
+      "name": "Chi lớn, mua gần đây",
+      "size": 617,
+      "share": 0.1448016897441915,
+      "revenueShare": 0.20994866130651138,
+      "median": [
+        36.46805555555556,
+        5,
+        2140.0699999999997,
+        381.4222222222222,
+        88,
+        296.4770833333333,
+        0.004724668916933106,
+        234.5
+      ],
+      "mean": [
+        47.52010512335673,
+        6.045380875202593,
+        2718.137487844411,
+        533.3275148510559,
+        101.47649918962723,
+        282.3780670358371,
+        0.020088604550150737,
+        302.8025975642455
+      ],
+      "repurchase": 0.7951977401129944,
+      "spend": 778.5528672316392,
+      "logSpend": 5.159673773202621,
+      "topProducts": [
+        "WHITE SPOT BLUE CERAMIC DRAWER KNOB (9% khách nhóm, gấp 2,6 lần)",
+        "EASTER CRAFT 4 CHICKS (9% khách nhóm, gấp 2,6 lần)",
+        "WHITE SPOT RED CERAMIC DRAWER KNOB (9% khách nhóm, gấp 2,4 lần)",
+        "DOORMAT ENGLISH ROSE (12% khách nhóm, gấp 2,3 lần)",
+        "VINTAGE CHRISTMAS GIFT SACK (9% khách nhóm, gấp 2,3 lần)"
+      ]
+    },
+    {
+      "segment": 2,
+      "name": "Chi lớn, vừa mua",
+      "size": 377,
+      "share": 0.08847688336071345,
+      "revenueShare": 0.09972799838603896,
+      "median": [
+        5.417361111111111,
+        6,
+        1824.9899999999998,
+        320.49666666666667,
+        83,
+        267.2736111111111,
+        0.0013737750505799,
+        194
+      ],
+      "mean": [
+        6.333915414087823,
+        6.1458885941644565,
+        2113.0959946949597,
+        393.32498933346386,
+        102.05305039787798,
+        237.2149720011788,
+        0.016900114194608132,
+        242.91963725929253
+      ],
+      "repurchase": 0.7537688442211056,
+      "spend": 621.0550251256284,
+      "logSpend": 4.832305213559807,
+      "topProducts": [
+        "BICYCLE PUNCTURE REPAIR KIT (9% khách nhóm, gấp 4,3 lần)",
+        "MINI LIGHTS WOODLAND MUSHROOMS (11% khách nhóm, gấp 3,3 lần)",
+        "CLASSIC CHROME BICYCLE BELL (11% khách nhóm, gấp 3,2 lần)",
+        "GINGHAM HEART  DOORSTOP RED (10% khách nhóm, gấp 3,0 lần)",
+        "TRADITIONAL NAUGHTS & CROSSES (13% khách nhóm, gấp 2,8 lần)"
+      ]
+    },
+    {
+      "segment": 3,
+      "name": "Chi vừa, thưa dần",
+      "size": 836,
+      "share": 0.19619807556911523,
+      "revenueShare": 0.09860144133454626,
+      "median": [
+        97.43055555555556,
+        2,
+        771.8799999999999,
+        354.04749999999996,
+        37.5,
+        247.44756944444444,
+        0,
+        208.75
+      ],
+      "mean": [
+        121.34514885699075,
+        2.3779904306220097,
+        942.1508851674646,
+        523.7986881977672,
+        46.933014354066984,
+        227.78047747208933,
+        0.014895456963196656,
+        325.3477472089316
+      ],
+      "repurchase": 0.4834162520729685,
+      "spend": 311.7653731343283,
+      "logSpend": 2.956690153480986,
+      "topProducts": [
+        "JAM MAKING SET WITH JARS (17% khách nhóm, gấp 1,3 lần)",
+        "SWEETHEART CAKESTAND 3 TIER (9% khách nhóm, gấp 1,2 lần)",
+        "COLOUR GLASS T-LIGHT HOLDER HANGING (9% khách nhóm, gấp 1,2 lần)",
+        "FELTCRAFT 6 FLOWER FRIENDS (9% khách nhóm, gấp 1,2 lần)",
+        "ENAMEL FLOWER JUG CREAM (8% khách nhóm, gấp 1,1 lần)"
+      ]
+    },
+    {
+      "segment": 4,
+      "name": "Chi vừa, mua gần đây",
+      "size": 583,
+      "share": 0.13682234217319877,
+      "revenueShare": 0.05271062053825191,
+      "median": [
+        16.61111111111111,
+        3,
+        656.4399999999998,
+        252.76333333333332,
+        42,
+        154.5986111111111,
+        0,
+        150
+      ],
+      "mean": [
+        17.113144415856667,
+        2.7032590051457976,
+        722.2258833619208,
+        303.4620430450052,
+        52.02401372212693,
+        162.15122570040023,
+        0.017092310290910278,
+        189.26045086988475
+      ],
+      "repurchase": 0.5740740740740741,
+      "spend": 538.6230740740742,
+      "logSpend": 3.4493160452296636,
+      "topProducts": [
+        "TRADITIONAL PICK UP STICKS GAME (9% khách nhóm, gấp 2,0 lần)",
+        "RABBIT NIGHT LIGHT (18% khách nhóm, gấp 1,7 lần)",
+        "LUNCH BAG PAISLEY PARK (8% khách nhóm, gấp 1,5 lần)",
+        "HAND WARMER RED LOVE HEART (9% khách nhóm, gấp 1,5 lần)",
+        "CHRISTMAS CRAFT WHITE FAIRY (9% khách nhóm, gấp 1,5 lần)"
+      ]
+    },
+    {
+      "segment": 5,
+      "name": "Chi ít, mới mua một lần",
+      "size": 689,
+      "share": 0.1616991316592349,
+      "revenueShare": 0.022107955273056708,
+      "median": [
+        42.27291666666667,
+        1,
+        239.41,
+        200.14000000000001,
+        17,
+        49.59027777777778,
+        0,
+        130
+      ],
+      "mean": [
+        43.297858208353496,
+        1.197387518142235,
+        256.31429608127695,
+        366.7810038703433,
+        22.258345428156748,
+        66.3535770440252,
+        0.021283328180811568,
+        220.75423318819543
+      ],
+      "repurchase": 0.43,
+      "spend": 183.06123333333335,
+      "logSpend": 2.4307604592959398,
+      "topProducts": [
+        "WOODEN STAR CHRISTMAS SCANDINAVIAN (8% khách nhóm, gấp 1,1 lần)",
+        "REX CASH+CARRY JUMBO SHOPPER (11% khách nhóm, gấp 1,0 lần)",
+        "HOT WATER BOTTLE KEEP CALM (9% khách nhóm, gấp 0,8 lần)",
+        "PAPER CHAIN KIT 50'S CHRISTMAS (8% khách nhóm, gấp 0,6 lần)",
+        "WHITE HANGING HEART T-LIGHT HOLDER (9% khách nhóm, gấp 0,5 lần)"
+      ]
+    },
+    {
+      "segment": 6,
+      "name": "Chi ít, một lần rồi thôi",
+      "size": 870,
+      "share": 0.20417742314010795,
+      "revenueShare": 0.02561520120043166,
+      "median": [
+        234.41736111111112,
+        1,
+        209.485,
+        185.225,
+        13,
+        245.66631944444447,
+        0,
+        100
+      ],
+      "mean": [
+        228.86704022988525,
+        1.1632183908045977,
+        235.19170114942543,
+        313.1160268199236,
+        16.69080459770115,
+        237.8009378991062,
+        0.029884857656655498,
+        218.4652490421456
+      ],
+      "repurchase": 0.25443786982248523,
+      "spend": 107.79255177514788,
+      "logSpend": 1.4259843215085226,
+      "topProducts": [
+        "WHITE HANGING HEART T-LIGHT HOLDER (12% khách nhóm, gấp 0,6 lần)",
+        "PARTY BUNTING (9% khách nhóm, gấp 0,6 lần)",
+        "REGENCY CAKESTAND 3 TIER (11% khách nhóm, gấp 0,5 lần)"
+      ]
+    }
+  ]
+}
