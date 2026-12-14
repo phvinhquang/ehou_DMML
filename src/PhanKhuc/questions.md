@@ -1,0 +1,2 @@
+- Các con số R, F, M (dùng để mô tả khách hàng) được chọn theo 1 quy tắc cụ thể hay chọn vì nó phù hợp với bài toán này
+- Vì sao dùng log mà không phải cách khác
