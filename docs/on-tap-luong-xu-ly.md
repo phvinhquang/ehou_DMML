@@ -198,6 +198,8 @@ Ví dụ dễ nhớ: tính trung bình và độ lệch từ điểm lớp A (h�
 
 ## Còn lại cho buổi sau
 
+> Cập nhật 15/12/2026: bước 6 và phần chỉ số của bước 7 đã học xong, xem `on-tap-buoc-6-7.md`. Buổi tiếp theo bắt đầu từ bước 8.
+
 - **Bước 6**: K-means (k-means++, 10 lần khởi tạo), Ward (cây phân cấp, cắt tại k), GMM (EM). Sau đó `Fitter.Ordered` đánh số nhóm theo trung vị chi tiêu giảm dần.
 - **Bước 7**: chấm điểm, gồm nhóm nhỏ nhất ≥ 3%, ARI bootstrap ≥ 0,80, R² dự báo validation, và Silhouette/DB/CH để tham khảo.
 - **Bước 8**: luật chọn. Có 38/108 cấu hình đạt điều kiện; k=4 có Silhouette cao nhất nhưng k=7 có R² tốt hơn; k=8 bị loại vì ARI 0,717.
