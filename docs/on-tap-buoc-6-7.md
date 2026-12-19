@@ -220,6 +220,8 @@ K-means đạt khoảng 91% của trần.
 
 ## Còn lại cho buổi sau
 
+> Cập nhật 19/12/2026: bước 8–10 và hai câu hỏi đang mở đã học xong, xem `on-tap-buoc-8-10.md`.
+
 - **Bước 8: luật chọn** (`Trainer.cs:78`, `Select`). Trong 38 cấu hình đạt điều kiện, lấy R² cao nhất, chênh ≤ 0,005 thì chọn ít nhóm hơn. Cần giải thích: vì sao k7 (0,3175) mà không phải k8 (0,3197, bị loại vì ARI 0,717); vì sao không chọn k4 dù Silhouette cao nhất.
 - **Bước 9**: đánh giá test, gồm các mốc so sánh và khoảng tin cậy bootstrap 95% (`Trainer.Compare`, `Trainer.Bootstrap`).
 - **Bước 10**: khớp mô hình cuối ở mốc deploy và đặt tên nhóm (`Trainer.Deploy`, `Naming.Describe`).
